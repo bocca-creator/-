@@ -1,5 +1,5 @@
 <?php return [
-    'site' => '',
+    'site' => '//oblionrise.site',
     'name' => 'LR WEB',
     'language' => 'RU',
     'template' => 'default',
